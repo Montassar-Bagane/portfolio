@@ -496,7 +496,7 @@
 
         .contact-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 20px;
         }
 
@@ -511,6 +511,7 @@
             transition: all 0.3s;
             text-decoration: none;
             color: var(--text);
+            min-width: 0;
         }
         .contact-card:hover {
             border-color: var(--accent);
@@ -531,8 +532,9 @@
         }
         .contact-icon svg { width: 20px; height: 20px; color: var(--accent-light); }
 
+        .contact-info { min-width: 0; }
         .contact-info .label { font-size: 0.8rem; color: var(--text-dim); }
-        .contact-info .value { font-size: 0.95rem; font-weight: 500; }
+        .contact-info .value { font-size: 0.95rem; font-weight: 500; overflow-wrap: anywhere; }
 
         /* ===== FOOTER ===== */
         footer {
